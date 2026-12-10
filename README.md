@@ -8,25 +8,25 @@ Wenbo Fu · Zhenye Yang · Yi Jiang · Fan Zhang · Jing Fan · Jinpeng Chen<sup
 Beijing University of Posts and Telecommunications<br>
 <sup>*</sup>Corresponding author
 
-[![AAAI 2027](https://img.shields.io/badge/AAAI-2027-blue)](#-citation)
+[![AAAI 2027](https://img.shields.io/badge/AAAI-2027-blue)](#citation)
 
-[🧩 Framework](#-framework) · [📦 Code Release](#-code-release) · [📝 Citation](#-citation) · [🙏 Acknowledgments](#-acknowledgments)
+[Framework](#framework) · [Code Release](#code-release) · [Citation](#citation) · [Acknowledgments](#acknowledgments)
 
 </div>
 
-## 🗞 News
+## News
 
 - TIDES has been accepted to AAAI 2027.
 
-## 🧩 Framework
+## Framework
 
 A user's recent interactions can reflect a shift in intent even when the items stay within the same category. TIDES compares short- and long-term interests derived from item text to estimate how prominently they diverge within a user's interaction history. The resulting continuous score controls how much high-frequency variation the sequence encoder retains and how the model adapts and combines its recommendation views.
 
-## 📦 Code Release
+## Code Release
 
 The first release will provide the SASRec implementation and configurations for Amazon Sports, Amazon Toys, Amazon Clothing, and Yelp.
 
-## 📝 Citation
+## Citation
 
 ```bibtex
 @inproceedings{fu2027tides,
@@ -37,7 +37,7 @@ The first release will provide the SASRec implementation and configurations for 
 }
 ```
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 We thank Xiaolin Lin, Weike Pan, and Zhong Ming for open-sourcing [IDURL](https://github.com/xiaolLIN/IDURL), which provided the codebase for the TIDES implementation.
 
