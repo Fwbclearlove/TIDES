@@ -10,7 +10,7 @@ Beijing University of Posts and Telecommunications<br>
 
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-blue)](#citation)
 
-[Framework](#framework) · [Code Release](#code-release) · [Citation](#citation) · [Acknowledgments](#acknowledgments)
+[Framework](#framework) · [Code Release](#code-release) · [Citation](#citation) · [Acknowledgments](#acknowledgments) · [Contact](#contact)
 
 </div>
 
@@ -42,3 +42,7 @@ The first release will provide the SASRec implementation and configurations for 
 We thank Xiaolin Lin, Weike Pan, and Zhong Ming for open-sourcing [IDURL](https://github.com/xiaolLIN/IDURL), which provided the codebase for the TIDES implementation.
 
 We also thank the [RecBole](https://github.com/RUCAIBox/RecBole) contributors for the framework used for data processing, training, and evaluation.
+
+## Contact
+
+Wenbo Fu · [clearmylove@bupt.edu.cn](mailto:clearmylove@bupt.edu.cn)
