@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112" width="400" height="112" role="img" aria-labelledby="title">
+  <title id="title">TIDES</title>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .lower-tide { fill: #79a8c4; }
+      .upper-tide { fill: #62d6c5; }
+      .wordmark { fill: #dbeaf2; }
+    }
+  </style>
+  <path class="lower-tide" fill="#276685"
+    d="M12 71C30 76 44 70 58 57C72 44 89 39 109 45C104 71 82 91 55 91C38 91 23 84 12 71Z"/>
+  <path class="upper-tide" fill="#129686"
+    d="M19 57C25 36 44 21 67 21C84 21 99 28 109 40C89 31 70 34 51 47C39 55 30 59 19 57Z"/>
+  <g class="wordmark" fill="#284e63">
+    <path d="M132 32H180V41H161V80H151V41H132Z"/>
+    <path d="M193 32H203V80H193Z"/>
+    <path fill-rule="evenodd" d="M221 32H241C258 32 268 42 268 56C268 70 258 80 241 80H221ZM231 41V71H240C252 71 258 65 258 56C258 47 252 41 240 41Z"/>
+    <path d="M282 32H321V41H292V51H318V60H292V71H322V80H282Z"/>
+    <path d="M375 37L370 44C365 41 360 39 354 39C348 39 344 41 344 44C344 48 349 50 357 51C369 54 376 57 376 66C376 76 367 81 355 81C345 81 336 78 330 73L336 66C341 70 349 73 355 73C362 73 366 71 366 67C366 63 361 62 353 60C341 57 334 54 334 45C334 36 342 31 354 31C362 31 370 33 375 37Z"/>
+  </g>
+</svg>
