@@ -40,3 +40,5 @@ The first release will provide the SASRec implementation and configurations for 
 ## 🙏 Acknowledgments
 
 We thank Xiaolin Lin, Weike Pan, and Zhong Ming for open-sourcing [IDURL](https://github.com/xiaolLIN/IDURL), which provided the codebase for the TIDES implementation.
+
+We also thank the [RecBole](https://github.com/RUCAIBox/RecBole) contributors for the framework used for data processing, training, and evaluation.
