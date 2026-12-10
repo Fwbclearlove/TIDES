@@ -10,7 +10,7 @@ Beijing University of Posts and Telecommunications<br>
 
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-blue)](#citation)
 
-[Framework](#framework) · [Code Release](#code-release) · [Citation](#citation) · [Acknowledgments](#acknowledgments) · [Contact](#contact)
+[Framework](#framework) · [Code Release](#code-release) · [Environment](#environment) · [Citation](#citation) · [Acknowledgments](#acknowledgments) · [Contact](#contact)
 
 </div>
 
@@ -25,6 +25,16 @@ A user's recent interactions can reflect a shift in intent even when the items s
 ## Code Release
 
 The first release will provide the SASRec implementation and configurations for Amazon Sports, Amazon Toys, Amazon Clothing, and Yelp.
+
+## Environment
+
+Tested environment for the SASRec implementation:
+
+- OS: Ubuntu 22.04.1 LTS
+- GPU: NVIDIA GeForce RTX 4090 (48 GB VRAM on the test instance)
+- Python: 3.10.8
+- PyTorch: 2.1.2 with CUDA 11.8 (`2.1.2+cu118`)
+
 
 ## Citation
 
